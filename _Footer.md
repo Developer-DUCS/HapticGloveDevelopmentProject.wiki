@@ -1,0 +1,1 @@
+&copy; Two Stooges Development Team | Developer Ducs
