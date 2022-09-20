@@ -10,4 +10,4 @@
 
 ### Flex Sensor
 The Flex sensor is a special Arduino sensor that measures the bending of an object through creating resistance that is read back by the Arduino. We have decided that the ZD10-100 500g Resistance Type FSR Sensor is the best for our project because it is readily available to us while also giving good and precise feedback for inputs. 
-<img src="https://m.media-amazon.com/images/I/51NegauSKoL._AC_SL1001_.jpg" alt="drawing" width="200"/>
+<img src="https://m.media-amazon.com/images/I/51NegauSKoL._AC_SL1001_.jpg" alt="drawing" width="100"/>
