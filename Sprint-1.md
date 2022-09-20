@@ -29,4 +29,4 @@ The Arduino we will be using to communicate for our device is going to be the Ar
 
 
 
-<img src="https://m.media-amazon.com/images/I/617FgMLTQYL._AC_SL1000_.jpg" alt="drawing" width="200"/>
+<img src="https://media.discordapp.net/attachments/1013809190562693212/1021575117177888788/unknown.png?width=196&height=22" alt="drawing" width="200"/>
