@@ -25,7 +25,7 @@ The Arduino we will be using to communicate for our device is going to be the Ar
 
 ### Costs of Parts
 
-<img src="https://media.discordapp.net/attachments/1013809190562693212/1021574725006282782/unknown.png?width=493&height=231" alt="drawing" width="200"/>
+<img src="https://media.discordapp.net/attachments/1013809190562693212/1021574725006282782/unknown.png?width=493&height=231" alt="drawing" width="500"/>
 
 .
 
