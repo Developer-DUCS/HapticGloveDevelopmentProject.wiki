@@ -21,4 +21,4 @@ The IMU or Inertial Measurement Unit is a sensor that reads many things, but the
 ### Arduino 
 The Arduino we will be using to communicate for our device is going to be the Arduino Nano RP2040 Connect. This small device is equipped with an IMU of its own to be used when measuring the movement of the hand relative to the body. It comes with both Bluetooth and Wi-Fi connections to communicate with a computer without the need of wires when we get to that point later. 
 
-<img src="https://m.media-amazon.com/images/I/617FgMLTQYL._AC_SL1000_.jpg" alt="drawing" width="100"/>
+<img src="https://m.media-amazon.com/images/I/617FgMLTQYL._AC_SL1000_.jpg" alt="drawing" width="200"/>
