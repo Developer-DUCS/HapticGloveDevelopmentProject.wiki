@@ -16,4 +16,4 @@ The Flex sensor is a special Arduino sensor that measures the bending of an obje
 ### IMU
 The IMU or Inertial Mesurment Unit is a sensor that reads many things, but the three we are using it for this project are its Gyroscope, Accelerometer and it Magnetometer to help us find object location in 3-D space. We are using the HiLetgo GY-521 MPU-6050 MPU6050 for this project because it is small, affordable and most importantly has precise measurments to map out its own location with little to no error range. 
 
-<img src="https://m.media-amazon.com/images/I/61Xr7VGOl1L._SL1010_.jpg" alt="drawing" width="120"/>
+<img src="https://m.media-amazon.com/images/I/61Xr7VGOl1L._SL1010_.jpg" alt="drawing" width="200"/>
