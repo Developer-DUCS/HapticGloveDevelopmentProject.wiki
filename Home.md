@@ -8,4 +8,4 @@ This wiki serves as the documentation for our project.
 ## Table of Contents
 * [System Inception](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/SystemInception)
 * [Sprint 1](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-1)
-* Sprint 2
+* [Sprint 2](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-2)
