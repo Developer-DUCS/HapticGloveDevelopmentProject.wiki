@@ -6,8 +6,12 @@ The Haptic Glove Development Project is a senior-led project headed by Riley Nic
 This wiki serves as the documentation for our project.
 
 ## Table of Contents
+* [Project Timeline](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/)
 * [System Inception](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/SystemInception)
 * [Sprint 1](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-1)
 * [Sprint 2](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-2)
 * [Sprint 3](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-3)
 * [Sprint 4](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-4)
+* [Sprint 5](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-5)
+* [Sprint 6](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-6)
+* [Sprint 7](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-7)
