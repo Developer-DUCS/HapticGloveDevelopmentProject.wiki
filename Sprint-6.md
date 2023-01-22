@@ -9,9 +9,11 @@ This specific Module had a max baud rate of 57600 while our current system uses 
 
 
 # Hardware Demo
-
+![Hardware Demo 1](https://cdn.discordapp.com/attachments/918637218019553291/1066832597549862952/image.png)
+![Hardware Demo 2](https://cdn.discordapp.com/attachments/918637218019553291/1066833203446419536/image.png)
 # Unity Demo
 ![Unity demo 1](https://cdn.discordapp.com/attachments/918637218019553291/1066832342318063679/image.png)
+![Unity demo 2](https://cdn.discordapp.com/attachments/918637218019553291/1066832464632365076/image.png)
 
 # Moving Forward
 * Working on finishing Bluetooth system
