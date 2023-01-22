@@ -7,3 +7,14 @@ The RP2040 Bluetooth system is a built in Bluetooth module. We originally planne
 The HC-05 Bluetooth module works against the RP2040's internal module system and because this module only works on boards with 8,16 or 20 MHz processors while the RP2040 uses a 133 MHz processor. 
 This specific Module had a max baud rate of 57600 while our current system uses a baud rate of 115200, so this Module is also unfit.
 
+
+# Hardware Demo
+
+# Unity Demo
+
+# Moving Forward
+* Working on finishing Bluetooth system
+* Soldering Circuit system
+* Multiplexing Circuit
+* Finishing Unity Sandbox Demo
+* Configure computer to read serial data as hand motion
