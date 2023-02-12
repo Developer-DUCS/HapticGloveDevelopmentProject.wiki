@@ -10,7 +10,8 @@
 
 Full success with the incorporation and implementation with the multiplexer to go from 2 inputs to 1 output read by the Arduino. This allows us to read 2 fingers at the same time meaning our system allows all 5 fingers and IMU sensor to function at the same rate.
 # Bluetooth
-![Bluetooth Module Photo]()
+![Bluetooth Module Photo](https://cdn.discordapp.com/attachments/1013809190562693212/1074470109466345513/image.png)
+
 ## Success​
 * Access of AT Controls​
 * Change BT Name & Baud Rate​
