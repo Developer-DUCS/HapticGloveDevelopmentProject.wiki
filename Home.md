@@ -15,3 +15,4 @@ This wiki serves as the documentation for our project.
 * [Sprint 5](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-5)
 * [Sprint 6](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-6)
 * [Sprint 7](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-7)
+* [Sprint 8](https://github.com/Developer-DUCS/HapticGloveDevelopmentProject/wiki/Sprint-8)
