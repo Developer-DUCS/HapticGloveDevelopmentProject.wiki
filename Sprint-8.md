@@ -6,7 +6,8 @@
 * Build/Design 1st Generation of Haptic glove Housing.
 
 # Multiplexer
-![Multiplexer Photo]()
+![Multiplexer Photo](https://cdn.discordapp.com/attachments/1013809190562693212/1074469978079760576/image.png)
+
 Full success with the incorporation and implementation with the multiplexer to go from 2 inputs to 1 output read by the Arduino. This allows us to read 2 fingers at the same time meaning our system allows all 5 fingers and IMU sensor to function at the same rate.
 # Bluetooth
 ![Bluetooth Module Photo]()
