@@ -22,7 +22,7 @@ Here is the layout of the final circuit. This will need to be applied and solder
 
 ## Download of code
 
-On the main page of the GitHub, you will find "Final_Program_Code.ino". Download this and open with the Arduino IDE (Link can be found [https://www.arduino.cc/en/software](Here)). Upload the Code to the Arduino Uno R3.
+On the main page of the GitHub, you will find "Final_Program_Code.ino". Download this and open with the Arduino IDE (This can be found at [https://www.arduino.cc/en/software](Here)). Upload the Code to the Arduino Uno R3.
 
 ## Testing of Circuit
 
