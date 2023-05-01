@@ -16,7 +16,9 @@ This is the list of parts, quantity and locations where the parts are available.
 
 ## Soldering of Circuit
 
+Here is the layout of the final circuit. This will need to be applied and soldered onto a pcb board. Use a simple breadboard to test, but values will not be read correctly until final circuit is soldered. 
 
+![Circuit Design](https://cdn.discordapp.com/attachments/1013809479676088411/1092224307393998860/circuit.png)
 
 ## Download of code
 
