@@ -25,11 +25,11 @@ Here is the layout of the final circuit. This will need to be applied and solder
 On the main page of the GitHub, you will find "Final_Program_Code.ino". Download this and open with the Arduino IDE (This can be found at [https://www.arduino.cc/en/software](Here)). Upload the Code to the Arduino Uno R3.
 
 ## Testing of Circuit
-
+To test this circuit, you can connect the Bluetooth module to the computer. You may need to guess what Com port the Bluetooth is connected to, but I found it usually connected to COM port 4 for serial monitors. Once the code is uploaded and the glove is wirelessly connected to the machine, you can read and test the values. During this process, you will need to change and map out the values read in the base code. You can do this by going into the code and changing the values read at 0 and 90 degrees. Change the corresponding values to the values read by a multimeter on your system. 
 
 
 ## Building of Glove
+Finally, you will need to build and develop the glove to fit your prototype. This progress will require some work of your own, but I recommend finding a way to connect the PCB to the top of the Glove that way the Flex sensors can fit into finger inserts, and placement of the Arduino onto a wrist strap. 
 
 
-
-
+With this, you should have the main tools and equipment needed to build a glove of your own! Experiment with different additions and addons to fit your specific needs! This project has no driver, so either you will need to build your own, find one that works or just use serial data. Best of Luck!
