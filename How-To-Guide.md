@@ -12,7 +12,7 @@ This is the list of parts, quantity and locations where the parts are available.
 | Multiplexer | 1 | [Multiplexer](https://www.amazon.com/HiLetgo-CD74HC4067-Channel-Multiplexer-Breakout/dp/B01DLHKLNE/ref=sr_1_1_sspa?crid=1M9LEILR3UNR5&keywords=multiplexer&qid=1682965425&sprefix=multiplexer%2Caps%2C131&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFMRkg4RTNBTVRHTkcmZW5jcnlwdGVkSWQ9QTA0NDUxMTk5TzFZTEZMOUlSNk8mZW5jcnlwdGVkQWRJZD1BMDAwMzI4NU9JNThCUkY0QkNSSCZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) |
 | Bluetooth Module | 1 | [HC-06](https://www.amazon.com/DSD-TECH-HC-06-Bluetooth-Raspberry/dp/B074J5WMH1/ref=sr_1_1_sspa?crid=1QQ4MVK05SG28&keywords=hc-06&qid=1682965470&sprefix=hc-06%2Caps%2C247&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFaU1hYVVFWTURFREcmZW5jcnlwdGVkSWQ9QTAzOTczMDMzRDU3SjZVOUFNNTJaJmVuY3J5cHRlZEFkSWQ9QTA3MDU5MDQxRU9XQlMwSEVNWTVBJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==) |
 | 22 Gauge Wire | Enough | [22 Gauge](https://www.amazon.com/Fermerry-Stranded-Electric-Tinned-Copper/dp/B089CQHRDT/ref=sr_1_6?keywords=22%2Bgauge%2Bwire&qid=1682965486&sprefix=22%2Bga%2Caps%2C176&sr=8-6&th=1) |
-
+| PCB Board | 1 | [PCB](https://www.amazon.com/ElectroCookie-Snappable-Arduino-Electronics-Gold-Plated/dp/B07ZYTZ48N/ref=sr_1_9?keywords=pcb+board&qid=1682965536&sprefix=PCB%2Caps%2C181&sr=8-9) |
 
 ## Soldering of Circuit
 
