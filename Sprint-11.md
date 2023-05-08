@@ -2,7 +2,7 @@
 For sprint 11, the idea was to finish up with a viable prototype for proof of concept before the end of the semester/conferences. 
 
 ## Goals
-**For our goals for sprint 11, we had X goals in mind:**
+**For our goals for sprint 11, we had 3 goals in mind:**
 * Finish soldering for the entire glove
 * Adjust values to accurately represent readings 
 * Build and improve GUI for demonstration
