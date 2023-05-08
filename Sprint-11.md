@@ -3,7 +3,7 @@ For sprint 11, the idea was to finish up with a viable prototype for proof of co
 
 ## Goals
 **For our goals for sprint 11, we had X goals in mind:**
-* Finish soldering for entire glove
+* Finish soldering for the entire glove
 * Adjust values to accurately represent readings 
 * Build and improve GUI for demonstration
 
@@ -14,4 +14,4 @@ For starters, we wanted to develop a driver system to take care of serial data r
 The glove was fully soldered and developed and reads sensor data correctly over wireless communication to the computer. The glove fits well and somewhat comfortably. Future goals include making it more comfortable for the wearer. 
 
 ## Demo Video
-[Video link to Vimeo](https://vimeo.com/manage/videos/824748438/97c0f6b8a6)
+[Video link to Vimeo](https://vimeo.com/824748438/97c0f6b8a6)
