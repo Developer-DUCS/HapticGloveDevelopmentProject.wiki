@@ -33,3 +33,6 @@ Finally, you will need to build and develop the glove to fit your prototype. Thi
 
 
 With this, you should have the main tools and equipment needed to build a glove of your own! Experiment with different additions and addons to fit your specific needs! This project has no driver, so either you will need to build your own, find one that works or just use serial data. Best of Luck!
+
+## Demo Video
+[Video link to Vimeo](https://vimeo.com/manage/videos/824748438/97c0f6b8a6)
